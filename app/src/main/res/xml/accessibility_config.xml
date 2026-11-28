@@ -4,4 +4,4 @@
     android:accessibilityFlags="flagDefault|flagReportViewIds"
     android:canRetrieveWindowContent="true"
     android:notificationTimeout="100"
-    android:description="Позволяет AIRI открывать приложения, нажимать кнопки и вводить текст по вашей команде" />
+    android:description="@string/accessibility_description" />
